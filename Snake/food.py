@@ -13,9 +13,9 @@ class Food:
 
     def __init__(self):
         """Initialize a black circle turtle at a random position."""
-        self._turtle = Turtle("circle")
+        self._turtle = Turtle("turtle")
         self._turtle.penup()
-        self._turtle.color("black")
+        self._turtle.color("lime")
         self._turtle.shapesize(stretch_len=1, stretch_wid=1)
         self.refresh()
 

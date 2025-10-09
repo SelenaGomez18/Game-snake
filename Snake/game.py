@@ -27,7 +27,7 @@ class Game:
         """
         self._screen = Screen()
         self._screen.setup(width=width, height=height)
-        self._screen.bgcolor(bg_color)
+        self._screen.bgcolor("black")
         self._screen.title(title)
         self._screen.tracer(0)
 

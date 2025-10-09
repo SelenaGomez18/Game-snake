@@ -13,7 +13,7 @@ class Scoreboard:
     def __init__(self):
         """Initialize hidden turtle and starting score."""
         self._turtle = Turtle()
-        self._turtle.color("black")
+        self._turtle.color("pink")
         self._turtle.penup()
         self._turtle.hideturtle()
         self._turtle.goto(0, 265)
@@ -36,7 +36,7 @@ class Scoreboard:
     def game_over(self, screen):
         """
         Display 'GAME OVER' and start blinking restart prompt asynchronously.
-        
+
         Args:
             screen (Screen): Turtle screen for scheduling blinking.
         """

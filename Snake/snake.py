@@ -30,8 +30,8 @@ class Snake:
 
     def _add_segment(self, position):
         """Add a segment at the given position (internal use)."""
-        segment = Turtle("square")
-        segment.color("green")
+        segment = Turtle("circle")
+        segment.color("yellow")
         segment.penup()
         segment.goto(position)
         self._segments.append(segment)
